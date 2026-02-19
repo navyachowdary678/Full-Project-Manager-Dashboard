@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Manager Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">Project Manager Dashboard</h1>
+
+        <!-- TOP CARDS -->
+        <div class="grid-3">
+
+            <div class="card">
+                <h2>Active Projects</h2>
+                <p>Total: 12 ongoing</p>
+
+                <div class="progress">
+                    <div class="progress-fill" style="width: 70%;"></div>
+                </div>
+
+                <button class="btn" id="btn-projects">View Details</button>
+            </div>
+
+            <div class="card">
+                <h2>Tasks Overview</h2>
+                <p>45 tasks remaining</p>
+
+                <div class="progress">
+                    <div class="progress-fill" style="width: 45%;"></div>
+                </div>
+
+                <button class="btn" id="btn-tasks">Check Tasks</button>
+            </div>
+
+            <div class="card">
+                <h2>📅 Calendar</h2>
+                <p>3 meetings today</p>
+
+                <button class="btn" id="btn-calendar">Open Calendar</button>
+            </div>
+
+        </div>
+
+        <!-- BOTTOM CARDS -->
+        <div class="grid-2">
+
+            <div class="card big">
+                <h2>Team Members</h2>
+                <ul class="list">
+                    <li>John Doe – Developer</li>
+                    <li>Emily Smith – Designer</li>
+                    <li>Michael Lee – Manager</li>
+                </ul>
+            </div>
+
+            <div class="card big">
+                <h2>Recent Activities</h2>
+                <ul class="list">
+                    <li>Task "UI Redesign" updated</li>
+                    <li>New comment on Project Alpha</li>
+                    <li>Meeting scheduled with team</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="closeBtn" class="close">&times;</span>
+            <h2 id="modal-title"></h2>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
